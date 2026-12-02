@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123f9d">
+
+<title>NEXZEN | Discover More</title>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'%3E%3Cpath fill='%231646a5' d='M2 70Q35 10 65 35L98 2 80 65Q60 90 40 62Z'/%3E%3C/svg%3E">
+
+<style>
+:root {
+--blue:#1646a5;
+--dark:#102f70;
+--light:#edf3ff;
+--bg:#f6f8fc;
+--white:#ffffff;
+--text:#172033;
+--muted:#778196;
+--line:#e8edf5;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html {
+scroll-behavior:smooth;
+scroll-padding-top:130px;
+}
+
+body {
+font-family:Arial,Helvetica,sans-serif;
+background:var(--bg);
+color:var(--text);
+overflow-x:hidden;
+}
+
+a {
+text-decoration:none;
+color:inherit;
+}
+
+button,input {
+font:inherit;
+}
+
+.topline {
+background:var(--dark);
+color:white;
+text-align:center;
+padding:9px 12px;
+font-size:12px;
+letter-spacing:1.2px;
+}
+
+/* HEADER */
+
+header {
+background:white;
+position:sticky;
+top:0;
+z-index:100;
+box-shadow:0 4px 20px rgba(0,0,0,.05);
+}
+
+.head {
+max-width:1200px;
+margin:auto;
+padding:15px 22px;
+display:flex;
+align-items:center;
+gap:25px;
+}
+
+/* BRAND LOGO */
+
+.brand {
+display:flex;
+align-items:center;
+gap:12px;
+flex-shrink:0;
+}
+
+.brand-symbol {
+width:76px;
+height:65px;
+display:block;
+}
+
+.brand-name {
+font-size:25px;
+font-weight:900;
+letter-spacing:2px;
+color:var(--blue);
+}
+
+/* SEARCH */
+
+.search {
+flex:1;
+display:flex;
+max-width:570px;
+background:#f2f5fa;
+border:1px solid var(--line);
+border-radius:12px;
+overflow:hidden;
+}
+
+.search input {
+width:100%;
+min-width:0;
+border:0;
+outline:none;
+background:transparent;
+padding:14px;
+}
+
+.search button {
+border:0;
+background:var(--blue);
+color:white;
+padding:0 23px;
+cursor:pointer;
+transition:.25s;
+}
+
+.search button:hover {
+background:var(--dark);
+}
+
+.quicklinks {
+display:flex;
+gap:17px;
+margin-left:auto;
+white-space:nowrap;
+font-size:13px;
+font-weight:600;
+}
+
+.quicklinks a {
+transition:.2s;
+}
+
+.quicklinks a:hover {
+color:var(--blue);
+}
+
+/* NAVIGATION */
+
+.navwrap {
+border-top:1px solid #f0f2f7;
+}
+
+.nav {
+max-width:1200px;
+margin:auto;
+padding:13px 22px;
+display:flex;
+gap:28px;
+overflow-x:auto;
+white-space:nowrap;
+font-size:14px;
+font-weight:700;
+scrollbar-width:none;
+}
+
+.nav::-webkit-scrollbar {
+display:none;
+}
+
+.nav a {
+color:#46536a;
+transition:.2s;
+}
+
+.nav a:hover {
+color:var(--blue);
+}
+
+/* HERO */
+
+.hero {
+max-width:1200px;
+margin:30px auto;
+padding:0 22px;
+}
+
+.hero-box {
+position:relative;
+overflow:hidden;
+border-radius:23px;
+background:linear-gradient(115deg,#102f70,#1646a5,#3972d3);
+padding:58px 52px;
+min-height:290px;
+color:white;
+}
+
+.hero-box:after {
+content:"";
+position:absolute;
+width:330px;
+height:330px;
+border:1px solid #ffffff35;
+border-radius:50%;
+right:8%;
+top:-100px;
+box-shadow:
+0 0 0 35px #ffffff0c,
+0 0 0 70px #ffffff08;
+}
+
+.eyebrow {
+font-size:12px;
+letter-spacing:2px;
+color:#dce8ff;
+font-weight:bold;
+}
+
+.hero h1 {
+font-size:clamp(34px,5vw,52px);
+line-height:1.12;
+margin:17px 0;
+max-width:600px;
+}
+
+.hero p {
+color:#e0eaff;
+line-height:1.7;
+max-width:520px;
+font-size:15px;
+margin-bottom:25px;
+}
+
+.primary {
+display:inline-block;
+background:white;
+color:var(--blue);
+padding:14px 21px;
+border-radius:9px;
+font-size:14px;
+font-weight:bold;
+transition:.25s;
+}
+
+.primary:hover {
+transform:translateY(-3px);
+box-shadow:0 8px 20px #0002;
+}
+
+/* SECTIONS */
+
+.section {
+max-width:1200px;
+margin:45px auto;
+padding:0 22px;
+}
+
+.section-head {
+display:flex;
+justify-content:space-between;
+align-items:end;
+margin-bottom:20px;
+}
+
+.section h2 {
+font-size:25px;
+}
+
+.section-head p {
+font-size:13px;
+color:var(--muted);
+margin-top:7px;
+}
+
+.seeall {
+color:var(--blue);
+font-size:13px;
+font-weight:bold;
+}
+
+/* CATEGORIES */
+
+.categories {
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:15px;
+}
+
+.cat {
+background:white;
+border:1px solid var(--line);
+border-radius:15px;
+padding:22px 17px;
+transition:.3s;
+}
+
+.cat:hover {
+transform:translateY(-5px);
+box-shadow:0 12px 30px #102f7010;
+border-color:#cbd9f5;
+}
+
+.cat-icon {
+width:48px;
+height:48px;
+background:var(--light);
+border-radius:13px;
+display:grid;
+place-items:center;
+font-size:23px;
+margin-bottom:15px;
+}
+
+.cat strong {
+display:block;
+font-size:14px;
+}
+
+.cat small {
+display:block;
+font-size:12px;
+color:var(--muted);
+margin-top:7px;
+}
+
+/* PRODUCTS */
+
+.products {
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:17px;
+}
+
+.product {
+background:white;
+border:1px solid var(--line);
+border-radius:16px;
+overflow:hidden;
+transition:.3s;
+}
+
+.product:hover {
+transform:translateY(-5px);
+box-shadow:0 12px 30px #102f7010;
+}
+
+.product-art {
+height:160px;
+background:linear-gradient(135deg,#eaf0fc,#f8faff);
+display:grid;
+place-items:center;
+font-size:50px;
+}
+
+.product-info {
+padding:16px;
+}
+
+.tag {
+font-size:10px;
+letter-spacing:1px;
+text-transform:uppercase;
+color:var(--blue);
+font-weight:bold;
+}
+
+.product h3 {
+font-size:16px;
+margin:10px 0 7px;
+}
+
+.product p {
+font-size:12px;
+color:var(--muted);
+line-height:1.6;
+margin-bottom:14px;
+}
+
+.price-row {
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.price {
+font-weight:800;
+}
+
+.details {
+font-size:12px;
+color:var(--blue);
+font-weight:bold;
+}
+
+.empty {
+display:none;
+text-align:center;
+padding:35px;
+background:white;
+border-radius:14px;
+color:var(--muted);
+}
+
+/* HELP CENTER */
+
+.helpband {
+max-width:1156px;
+margin:45px auto;
+padding:30px;
+background:#eaf1ff;
+border-radius:18px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+}
+
+.helpband h2 {
+font-size:21px;
+margin-bottom:8px;
+}
+
+.helpband p {
+font-size:13px;
+color:#596982;
+line-height:1.6;
+}
+
+.helpband a {
+background:var(--blue);
+color:white;
+padding:13px 19px;
+border-radius:9px;
+font-size:13px;
+font-weight:bold;
+transition:.2s;
+white-space:nowrap;
+}
+
+.helpband a:hover {
+background:var(--dark);
+}
+
+/* FOOTER */
+
+footer {
+background:#101d38;
+color:white;
+margin-top:55px;
+}
+
+.foot {
+max-width:1200px;
+margin:auto;
+padding:45px 22px 30px;
+display:flex;
+justify-content:space-between;
+gap:35px;
+flex-wrap:wrap;
+}
+
+.footbrand {
+font-size:25px;
+font-weight:900;
+letter-spacing:2px;
+}
+
+.foot p {
+max-width:340px;
+font-size:13px;
+color:#afbdd4;
+line-height:1.8;
+margin-top:12px;
+}
+
+/* SOCIAL ICONS */
+
+.socials {
+display:flex;
+gap:12px;
+margin-top:20px;
+}
+
+.socials button {
+width:42px;
+height:42px;
+display:grid;
+place-items:center;
+border:1px solid #53617b;
+border-radius:50%;
+background:transparent;
+color:white;
+cursor:default;
+transition:.25s;
+}
+
+.socials button svg {
+width:19px;
+height:19px;
+fill:currentColor;
+}
+
+.socials button:hover {
+background:#ffffff15;
+}
+
+.socials button:focus {
+outline:2px solid #8db5ff;
+outline-offset:3px;
+}
+
+.footlinks {
+display:flex;
+gap:65px;
+flex-wrap:wrap;
+}
+
+.footlinks strong {
+display:block;
+margin-bottom:16px;
+}
+
+.footlinks a {
+display:block;
+font-size:13px;
+color:#afbdd4;
+margin:12px 0;
+transition:.2s;
+}
+
+.footlinks a:hover {
+color:white;
+}
+
+.copyright {
+border-top:1px solid #2b3851;
+text-align:center;
+padding:18px;
+font-size:12px;
+color:#9eacc4;
+}
+
+/* RESPONSIVE TABLET */
+
+@media(max-width:900px) {
+
+.head {
+flex-wrap:wrap;
+gap:15px;
+}
+
+.brand-symbol {
+width:65px;
+height:57px;
+}
+
+.search {
+order:3;
+flex-basis:100%;
+max-width:none;
+}
+
+.quicklinks {
+margin-left:auto;
+}
+
+.categories {
+grid-template-columns:repeat(3,1fr);
+}
+
+.products {
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* RESPONSIVE MOBILE */
+
+@media(max-width:550px) {
+
+.topline {
+font-size:10px;
+letter-spacing:.7px;
+}
+
+.head {
+padding:12px 15px;
+gap:12px;
+}
+
+.brand {
+gap:8px;
+}
+
+.brand-symbol {
+width:57px;
+height:49px;
+}
+
+.brand-name {
+font-size:20px;
+}
+
+.quicklinks {
+gap:12px;
+font-size:11px;
+}
+
+.quicklinks a:nth-child(2) {
+display:none;
+}
+
+.search input {
+font-size:13px;
+padding:12px;
+}
+
+.search button {
+padding:0 16px;
+font-size:13px;
+}
+
+.nav {
+padding:13px 15px;
+gap:22px;
+font-size:13px;
+}
+
+.hero {
+padding:0 15px;
+margin-top:20px;
+}
+
+.hero-box {
+padding:35px 24px;
+min-height:270px;
+border-radius:17px;
+}
+
+.hero h1 {
+font-size:35px;
+}
+
+.hero p {
+font-size:13px;
+}
+
+.section {
+padding:0 15px;
+margin:35px auto;
+}
+
+.section h2 {
+font-size:21px;
+}
+
+.categories {
+grid-template-columns:repeat(2,1fr);
+gap:11px;
+}
+
+.cat {
+padding:17px 13px;
+}
+
+.products {
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:11px;
+}
+
+.product-art {
+height:115px;
+font-size:39px;
+}
+
+.product-info {
+padding:12px;
+}
+
+.product h3 {
+font-size:14px;
+}
+
+.product p {
+font-size:11px;
+}
+
+.helpband {
+margin:30px 15px;
+padding:23px;
+align-items:flex-start;
+flex-direction:column;
+}
+
+.foot {
+padding:35px 18px;
+}
+
+.footlinks {
+gap:35px;
+}
+
+.copyright {
+font-size:11px;
+}
+
+}
+
+@media(max-width:360px) {
+
+.brand-symbol {
+width:48px;
+}
+
+.brand-name {
+font-size:18px;
+}
+
+.hero h1 {
+font-size:29px;
+}
+
+.products {
+grid-template-columns:1fr;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="topline">
+WELCOME TO NEXZEN — DISCOVER MORE, SHOP SMARTER
+</div>
+
+<header>
+
+<div class="head">
+
+<a class="brand" href="#" aria-label="NEXZEN Home">
+
+<!-- NEXZEN ORIGINAL SYMBOL STYLE -->
+
+<svg class="brand-symbol" viewBox="0 0 120 85">
+
+<path fill="#1646a5"
+d="M4 70C22 43 47 10 73 22C83 27 88 38 94 48L117 1L102 55C94 80 71 85 53 69C40 58 24 60 4 70Z"/>
+
+<path fill="white"
+d="M16 66C35 47 55 32 75 38C61 33 39 47 16 66Z"/>
+
+<path fill="white"
+d="M27 62C46 48 63 43 79 51C62 46 46 53 27 62Z"/>
+
+</svg>
+
+<span class="brand-name">NEXZEN</span>
+
+</a>
+
+<form class="search" id="searchForm">
+
+<input
+type="search"
+id="searchInput"
+placeholder="Search products, books, categories..."
+>
+
+<button type="submit">Search</button>
+
+</form>
+
+<div class="quicklinks">
+<a href="#contact">Contact</a>
+<a href="#feedback">Feedback</a>
+<a href="#help">Help Center</a>
+</div>
+
+</div>
+
+<div class="navwrap">
+
+<nav class="nav">
+
+<a href="#">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">All Products</a>
+<a href="#products" data-filter="E-books">E-books</a>
+<a href="#products" data-filter="Digital Products">Digital Products</a>
+<a href="#help">Support</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+<div class="hero-box">
+
+<div class="eyebrow">
+ONE MARKETPLACE. MORE POSSIBILITIES.
+</div>
+
+<h1>
+Find What You Need.<br>
+Discover What's Next.
+</h1>
+
+<p>
+Explore books, digital products, technology and everyday essentials — all in one place.
+</p>
+
+<a href="#products" class="primary">
+Explore Marketplace →
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="categories">
+
+<div class="section-head">
+
+<div>
+<h2>Explore Categories</h2>
+<p>Browse the marketplace your way.</p>
+</div>
+
+<a href="#products" class="seeall">View All →</a>
+
+</div>
+
+<div class="categories">
+
+<a href="#products" class="cat" data-filter="E-books">
+<div class="cat-icon">📚</div>
+<strong>E-books</strong>
+<small>Books & Learning</small>
+</a>
+
+<a href="#products" class="cat" data-filter="Digital Products">
+<div class="cat-icon">💾</div>
+<strong>Digital Products</strong>
+<small>Useful Digital Items</small>
+</a>
+
+<a href="#products" class="cat" data-filter="Technology">
+<div class="cat-icon">⌨️</div>
+<strong>Technology</strong>
+<small>Tech & Accessories</small>
+</a>
+
+<a href="#products" class="cat" data-filter="Lifestyle">
+<div class="cat-icon">✨</div>
+<strong>Lifestyle</strong>
+<small>Everyday Essentials</small>
+</a>
+
+<a href="#products" class="cat" data-filter="Others">
+<div class="cat-icon">🛍️</div>
+<strong>Others</strong>
+<small>More To Discover</small>
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="products">
+
+<div class="section-head">
+
+<div>
+<h2>Featured Products</h2>
+<p>Demo products — actual products coming soon.</p>
+</div>
+
+<a href="#products" class="seeall" id="clearFilter">
+Show All →
+</a>
+
+</div>
+
+<div class="products">
+
+<article class="product" data-name="The Learning Mind" data-category="E-books">
+
+<div class="product-art">📘</div>
+
+<div class="product-info">
+
+<span class="tag">E-books</span>
+
+<h3>The Learning Mind</h3>
+
+<p>Demo book listing. Product details will be updated later.</p>
+
+<div class="price-row">
+<span class="price">৳ —</span>
+<span class="details">Coming Soon</span>
+</div>
+
+</div>
+
+</article>
+
+<article class="product" data-name="Creative Design Pack" data-category="Digital Products">
+
+<div class="product-art">🎨</div>
+
+<div class="product-info">
+
+<span class="tag">Digital Products</span>
+
+<h3>Creative Design Pack</h3>
+
+<p>Demo digital product. Final content coming soon.</p>
+
+<div class="price-row">
+<span class="price">৳ —</span>
+<span class="details">Coming Soon</span>
+</div>
+
+</div>
+
+</article>
+
+<article class="product" data-name="Everyday Tech Kit" data-category="Technology">
+
+<div class="product-art">🎧</div>
+
+<div class="product-info">
+
+<span class="tag">Technology</span>
+
+<h3>Everyday Tech Kit</h3>
+
+<p>Sample technology listing for layout preview.</p>
+
+<div class="price-row">
+<span class="price">৳ —</span>
+<span class="details">Coming Soon</span>
+</div>
+
+</div>
+
+</article>
+
+<article class="product" data-name="Daily Essentials Set" data-category="Lifestyle">
+
+<div class="product-art">🎒</div>
+
+<div class="product-info">
+
+<span class="tag">Lifestyle</span>
+
+<h3>Daily Essentials Set</h3>
+
+<p>Sample lifestyle listing. Real product will replace this.</p>
+
+<div class="price-row">
+<span class="price">৳ —</span>
+<span class="details">Coming Soon</span>
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+<div class="empty" id="emptyState">
+No matching products found. Try another search.
+</div>
+
+</section>
+
+<section class="helpband" id="help">
+
+<div>
+<h2>Need a Hand?</h2>
+<p>Our Help Center and support options will guide you through your shopping experience.</p>
+</div>
+
+<a href="#contact">Contact Support →</a>
+
+</section>
+
+</main>
+
+<footer>
+
+<div class="foot">
+
+<div id="contact">
+
+<div class="footbrand">NEXZEN</div>
+
+<p>
+A growing marketplace for books, digital products and more.
+Discover something useful every day.
+</p>
+
+<!-- SOCIAL ICONS: LINKS NOT CONNECTED YET -->
+
+<div class="socials">
+
+<button type="button" aria-label="TikTok - Coming Soon">
+<svg viewBox="0 0 24 24">
+<path d="M19.5 8.1a7.1 7.1 0 0 1-4.4-1.5v8.1a6.1 6.1 0 1 1-6.1-6.1c.4 0 .8 0 1.2.1v3.2a3 3 0 1 0 1.7 2.8V2h3.2c.2 2.5 1.9 4.5 4.4 4.8z"/>
+</svg>
+</button>
+
+<button type="button" aria-label="Instagram - Coming Soon">
+<svg viewBox="0 0 24 24">
+<path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2.5A2.5 2.5 0 0 0 4.5 7v10A2.5 2.5 0 0 0 7 19.5h10a2.5 2.5 0 0 0 2.5-2.5V7A2.5 2.5 0 0 0 17 4.5zm5 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2.5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.8-4a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/>
+</svg>
+</button>
+
+<button type="button" aria-label="YouTube - Coming Soon">
+<svg viewBox="0 0 24 24">
+<path d="M23 7a3 3 0 0 0-2.1-2.1C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7a31 31 0 0 0-.5 5 31 31 0 0 0 .5 5 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5A3 3 0 0 0 23 17a31 31 0 0 0 .5-5 31 31 0 0 0-.5-5zM9.5 15.5v-7l6 3.5z"/>
+</svg>
+</button>
+
+<button type="button" aria-label="Facebook - Coming Soon">
+<svg viewBox="0 0 24 24">
+<path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8z"/>
+</svg>
+</button>
+
+</div>
+
+</div>
+
+<div class="footlinks">
+
+<div>
+<strong>Explore</strong>
+<a href="#categories">Categories</a>
+<a href="#products">All Products</a>
+<a href="#products">E-books</a>
+</div>
+
+<div id="feedback">
+<strong>Support</strong>
+<a href="#contact">Contact Us</a>
+<a href="#feedback">Feedback</a>
+<a href="#help">Help Center</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 NEXZEN. All Rights Reserved.
+</div>
+
+</footer>
+
+<script>
+
+const input = document.getElementById("searchInput");
+
+const cards = [...document.querySelectorAll(".product")];
+
+const empty = document.getElementById("emptyState");
+
+function filterProducts(term = "") {
+
+const q = term.trim().toLowerCase();
+
+let shown = 0;
+
+cards.forEach(card => {
+
+const content = (
+card.dataset.name + " " +
+card.dataset.category + " " +
+card.innerText
+).toLowerCase();
+
+const match = content.includes(q);
+
+card.style.display = match ? "" : "none";
+
+if(match) shown++;
+
+});
+
+empty.style.display = shown ? "none" : "block";
+
+}
+
+document.getElementById("searchForm")
+.addEventListener("submit", function(e) {
+
+e.preventDefault();
+
+filterProducts(input.value);
+
+document.getElementById("products")
+.scrollIntoView({behavior:"smooth"});
+
+});
+
+input.addEventListener("input", function() {
+
+filterProducts(input.value);
+
+});
+
+document.querySelectorAll("[data-filter]")
+.forEach(link => {
+
+link.addEventListener("click", function() {
+
+const category = this.dataset.filter;
+
+input.value = category;
+
+filterProducts(category);
+
+});
+
+});
+
+document.getElementById("clearFilter")
+.addEventListener("click", function() {
+
+input.value = "";
+
+filterProducts("");
+
+});
+
+</script>
+
+</body>
+</html>
